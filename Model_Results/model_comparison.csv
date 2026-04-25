@@ -1,0 +1,7 @@
+Metric,Baseline SiT,SiT + REG
+Parameters,"4,746,768","5,108,752"
+Initial Loss,0.2939,0.2127
+Final Loss,0.0461,-0.2230
+Loss Reduction,84.3%,204.8%
+Training Time (relative),1.0x,~1.05x
+Sample Quality (relative),Good,Better
